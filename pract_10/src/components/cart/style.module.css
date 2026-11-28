@@ -1,0 +1,18 @@
+.cart {
+    position: relative;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.count {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #316480;
+    font-size: 10px;
+    line-height: 14px;
+    text-align: center;
+}

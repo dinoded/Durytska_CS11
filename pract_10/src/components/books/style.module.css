@@ -1,0 +1,27 @@
+.section {
+    padding: 60px 0;
+    background: #f6fbfc;
+    text-align: center;
+}
+
+.sub {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+}
+
+.title {
+    margin: 8px 0 24px;
+    font-family: 'Lora', serif;
+    font-size: 56px;
+    font-weight: 400;
+}
+
+.list {
+    width: 1140px;
+    margin: auto;
+    padding: 30px 39px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 75px;
+    background: #ffffff;
+}

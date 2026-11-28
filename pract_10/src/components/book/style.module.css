@@ -1,0 +1,35 @@
+.book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.img {
+    width: 300px;
+}
+
+.title {
+    margin: 18px 0 20px;
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.prices {
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.old {
+    color: #a8d8dc;
+    font-size: 17px;
+    text-decoration: line-through;
+}
+
+.price {
+    color: #316480;
+    font-size: 19px;
+    font-weight: 600;
+}

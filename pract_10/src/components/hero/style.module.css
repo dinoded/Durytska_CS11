@@ -1,0 +1,41 @@
+.hero {
+    width: 1140px;
+    margin: auto;
+    padding: 60px 0 61px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text {
+    width: 400px;
+}
+
+.reviews {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+}
+
+.title {
+    margin: 14px 0 16px;
+    font-family: 'Lora', serif;
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 96px;
+}
+
+.desc {
+    margin-bottom: 24px;
+    font-size: 19px;
+    line-height: 40px;
+}
+
+.imgBox {
+    width: 722px;
+    height: 704px;
+    overflow: hidden;
+}
+
+.img {
+    width: 100%;
+}

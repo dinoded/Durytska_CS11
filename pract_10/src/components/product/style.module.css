@@ -1,0 +1,51 @@
+.section {
+    width: 1140px;
+    margin: auto;
+    padding-bottom: 61px;
+    display: flex;
+    align-items: center;
+    gap: 31px;
+}
+
+.imgBox {
+    width: 569px;
+    height: 550px;
+    overflow: hidden;
+}
+
+.img {
+    width: 100%;
+}
+
+.text {
+    width: 512px;
+}
+
+.title {
+    font-family: 'Lora', serif;
+    font-size: 56px;
+    font-weight: 400;
+}
+
+.author {
+    margin: 18px 0 20px;
+    font-family: 'Lora', serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.desc {
+    margin-bottom: 18px;
+    font-size: 20px;
+    line-height: 40px;
+}
+
+.info {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    line-height: 29px;
+}
+
+.bold {
+    font-weight: 700;
+}

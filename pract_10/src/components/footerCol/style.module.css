@@ -1,0 +1,14 @@
+.col {
+    width: 272px;
+}
+
+.title {
+    margin-bottom: 14px;
+    font-family: 'Lora', serif;
+    font-size: 19px;
+}
+
+.line {
+    font-size: 15px;
+    line-height: 22px;
+}

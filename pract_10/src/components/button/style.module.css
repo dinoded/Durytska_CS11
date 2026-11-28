@@ -1,0 +1,21 @@
+.btn {
+    display: block;
+    width: 205px;
+    padding: 18px 0;
+    background: #6c8d90;
+    box-shadow: 6px 6px 0 #bddced;
+    color: #ffffff;
+    font-size: 16px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.small {
+    width: 149px;
+    padding: 8px 0;
+    background: #a8d8dc;
+    box-shadow: none;
+    color: #111111;
+    font-size: 14px;
+}

@@ -1,0 +1,16 @@
+.nav {
+    display: flex;
+    gap: 38px;
+}
+
+.link {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.active {
+    color: #cde9ec;
+}
