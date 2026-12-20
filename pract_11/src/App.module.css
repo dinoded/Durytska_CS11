@@ -1,0 +1,12 @@
+.page {
+  width: 935px;
+  margin: 0 auto;
+  padding: 34px 0;
+}
+
+.main {
+  margin-top: 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+}
