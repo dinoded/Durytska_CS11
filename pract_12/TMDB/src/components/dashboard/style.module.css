@@ -1,0 +1,42 @@
+.top {
+    margin-bottom: 27px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    font-size: 34px;
+}
+
+.sub {
+    margin-top: 4px;
+    font-size: 15px;
+    color: #334155;
+}
+
+.count {
+    padding: 7px 13px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.error {
+    margin-top: 22px;
+    padding: 14px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+.list {
+    margin-top: 32px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 27px;
+}

@@ -1,0 +1,35 @@
+.card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.img {
+    aspect-ratio: 2 / 3;
+    background: #e2e8f0;
+}
+
+.info {
+    padding: 17px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.title,
+.line,
+.short {
+    height: 13px;
+    background: #e2e8f0;
+    border-radius: 5px;
+}
+
+.title {
+    width: 70%;
+    height: 17px;
+}
+
+.short {
+    width: 40%;
+}
